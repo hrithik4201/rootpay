@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap");
+
+/* Design tokens (kept as CSS variables for easy tweaks to match screenshots). */
+:root {
+  --bg: #f6f7f9;
+  --panel-bg: #ffffff;
+  --text: #132c4a;
+  --muted: #8292a1;
+  --border: #d0d5dd;
+  --border-strong: #c1c8d6;
+  --input-border: #729cf0;
+  --brand: #0054fd;
+  --brand-pressed: #0047d4;
+  --shadow-card: 0 10px 22px rgba(16, 24, 40, 0.08);
+  --radius-xl: 12px;
+  --radius-lg: 14px;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family:
+    "Rubik",
+    ui-sans-serif,
+    system-ui,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Improve default focus behavior across custom controls. */
+:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--brand) 55%, transparent);
+  outline-offset: 2px;
+}
